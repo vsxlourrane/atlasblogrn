@@ -1,0 +1,107 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --areia: #F5F0E8;
+  --expresso: #2A1F15;
+  --ouro: #C9A050;
+  --atlantico: #2C5F6E;
+  --bronze: #A07850;
+  --branco: #FFFFFF;
+  --creme: #FAF7F2;
+
+  --background: #F5F0E8;
+  --foreground: #2A1F15;
+  --card: #FFFFFF;
+  --card-foreground: #2A1F15;
+  --popover: #F5F0E8;
+  --popover-foreground: #2A1F15;
+  --primary: #2A1F15;
+  --primary-foreground: #F5F0E8;
+  --secondary: #FAF7F2;
+  --secondary-foreground: #2A1F15;
+  --muted: #EAE3D5;
+  --muted-foreground: #6B5E52;
+  --accent: #C9A050;
+  --accent-foreground: #2A1F15;
+  --destructive: #B91C1C;
+  --destructive-foreground: #FFFFFF;
+  --border: transparent;
+  --input: transparent;
+  --ring: transparent;
+  --chart-1: #C9A050;
+  --chart-2: #2C5F6E;
+  --chart-3: #A07850;
+  --chart-4: #2A1F15;
+  --chart-5: #6B5E52;
+  --radius: 0.25rem;
+}
+
+@theme inline {
+  --font-sans: var(--font-sans), 'Inter', system-ui, sans-serif;
+  --font-serif: var(--font-serif), 'Cormorant Garamond', Georgia, serif;
+  --font-display: var(--font-serif), 'Cormorant Garamond', Georgia, serif;
+  
+  --color-areia: #F5F0E8;
+  --color-expresso: #2A1F15;
+  --color-ouro: #C9A050;
+  --color-atlantico: #2C5F6E;
+  --color-bronze: #A07850;
+  --color-branco: #FFFFFF;
+  --color-creme: #FAF7F2;
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+}
+
+@layer base {
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-serif);
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F5F0E8;
+}
+::-webkit-scrollbar-thumb {
+  background: #A07850;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #C9A050;
+}
